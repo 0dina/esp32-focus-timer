@@ -1,0 +1,34 @@
+{
+  "verification_date": "2026-12-14",
+  "result": "PASS",
+  "board": "esp32:esp32:esp32",
+  "arduino_cli": "1.6.0",
+  "esp32_core": "3.3.12",
+  "libraries": [
+    {
+      "name": "Adafruit BusIO",
+      "version": "1.17.4"
+    },
+    {
+      "name": "Adafruit GFX Library",
+      "version": "2.0.0"
+    },
+    {
+      "name": "Adafruit SSD1306",
+      "version": "2.5.18"
+    },
+    {
+      "name": "PubSubClient",
+      "version": "2.8"
+    }
+  ],
+  "program_storage_bytes": 327179,
+  "global_ram_bytes": 24064,
+  "source_sha256": {
+    "focus_tracker/focus_tracker.ino": "4eeae001270092a9c1ba99eb37b377bb7d4d74d122b8815b7ec2ef3b4d972250"
+  },
+  "application_binary_sha256": "0306b4a108cadae5bc6754ee3d67e08067d410629dbb113bebf53cf209ae87b5",
+  "validation_scope": "Compilation of submission sources with the pinned, locally installed ESP32 toolchain. No new hardware upload during submission preparation. See VALIDATION.md for earlier physical tests.",
+  "build_script": "tools/esp32.ps1 -Action Build",
+  "local_config_override_used": true
+}

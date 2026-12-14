@@ -1,0 +1,13 @@
+# Generated builds and local tool installations
+build/
+.build-cache/
+.arduino/
+.pio/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+secrets.h
+secrets.local.*

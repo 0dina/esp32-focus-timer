@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/focus_tracker.ino.bin"
+elf = "build/focus_tracker.ino.elf"
